@@ -18,4 +18,5 @@ urlpatterns = [
 
   #Template
   path('templating', views.template_view, name="templating"),
+  path('todos/', views.todos_view, name="todos"),
 ]
