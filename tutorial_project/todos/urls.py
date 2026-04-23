@@ -14,5 +14,8 @@ urlpatterns = [
   # POST Request
   path('postendpoint', views.post_example, name = 'post_example'),
   path('submitendpoint', views.submit_example, name= 'submit_example'),
-  path('submitdjango', views.submit_django_form, name= 'submit_django')
+  path('submitdjango', views.submit_django_form, name= 'submit_django'),
+
+  #Template
+  path('templating', views.template_view, name="templating"),
 ]
